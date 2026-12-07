@@ -1,4 +1,4 @@
-"""CapitalPulse — Analizador Inteligente de Cartera e Inversiones (MVP)."""
+"""Pulse Capital — Analizador Inteligente de Cartera e Inversiones (MVP)."""
 
 from __future__ import annotations
 
@@ -34,7 +34,7 @@ from market_data import (
 
 
 st.set_page_config(
-    page_title="CapitalPulse · Analizador de Cartera",
+    page_title="Pulse Capital · Analizador de Cartera",
     page_icon="📈",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -181,7 +181,7 @@ with st.sidebar:
     st.download_button(
         "⬇️ Descargar plantilla CSV",
         data=csv_template,
-        file_name="plantilla_cartera_capitalpulse.csv",
+        file_name="plantilla_cartera_pulsecapital.csv",
         mime="text/csv",
         use_container_width=True,
     )
@@ -220,7 +220,7 @@ with st.sidebar:
 st.markdown(
     """
     <div class="hero-box">
-      <div class="badge">CAPITALPULSE ARGENTINA · EDUCACIÓN & DATA FINANCE</div>
+      <div class="badge">PULSE CAPITAL ARGENTINA · EDUCACIÓN & DATA FINANCE</div>
       <p class="hero-title">📈 Analizador Inteligente de Cartera · MEP / CCL / CEDEARs</p>
       <p class="hero-sub">Herramienta educativa y analítica en Python + IA para medir rendimiento real, riesgo institucional (Sharpe, Beta, Drawdown), cobertura cambiaria y proyecciones Monte Carlo.</p>
     </div>
@@ -947,14 +947,14 @@ with tab4:
     e1.download_button(
         "📄 Descargar Reporte Ejecutivo (HTML / Imprimir a PDF)",
         data=html_report.encode("utf-8"),
-        file_name="CapitalPulse_Reporte_Cartera.html",
+        file_name="PulseCapital_Reporte_Cartera.html",
         mime="text/html",
         use_container_width=True,
     )
     e2.download_button(
         "📊 Descargar Tabla de Posiciones (CSV)",
         data=holdings_df.to_csv(index=False).encode("utf-8"),
-        file_name="CapitalPulse_Posiciones.csv",
+        file_name="PulseCapital_Posiciones.csv",
         mime="text/csv",
         use_container_width=True,
     )
@@ -1021,6 +1021,6 @@ with tab5:
         type="primary",
     )
     st.caption(
-        "Aviso legal (CNV / Uso Educativo): CapitalPulse y los contenidos formativos asociados tienen fines estrictamente educativos, "
+        "Aviso legal (CNV / Uso Educativo): Pulse Capital y los contenidos formativos asociados tienen fines estrictamente educativos, "
         "informativos y de análisis de datos. No constituyen asesoramiento financiero personalizado ni recomendaciones de compra o venta de valores negociables."
     )

@@ -127,7 +127,7 @@ def build_html_report(
 <html lang="es">
 <head>
 <meta charset="UTF-8" />
-<title>CapitalPulse — Reporte de Cartera ({date.today().isoformat()})</title>
+<title>Pulse Capital — Reporte de Cartera ({date.today().isoformat()})</title>
 <style>
   body {{ font-family: 'Segoe UI', Arial, sans-serif; background:#0B1120; color:#F1F5F9; padding:32px; max-width:960px; margin:auto; }}
   h1, h2 {{ color:#00D4AA; }}
@@ -143,7 +143,7 @@ def build_html_report(
 </style>
 </head>
 <body>
-  <h1>CapitalPulse · Reporte de Cartera</h1>
+  <h1>Pulse Capital · Reporte de Cartera</h1>
   <p>Generado el {date.today().strftime('%d/%m/%Y')} · Por <strong>Cristian Enzo Palacios</strong> (Data & Finance Analytics)</p>
   <div class="kpis">
     <div class="kpi"><span>Valor Actual</span><strong>USD {metrics.current_value:,.2f}</strong></div>

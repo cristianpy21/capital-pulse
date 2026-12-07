@@ -1,4 +1,4 @@
-# 📈 CapitalPulse Argentina — Analizador Inteligente de Cartera (MEP / CCL / IPC / Backtesting)
+# 📈 Pulse Capital Argentina — Analizador Inteligente de Cartera (MEP / CCL / IPC / Backtesting)
 
 Aplicación web interactiva construida en **Python + Streamlit + Plotly + yfinance + DolarAPI + ArgentinaDatos** para analizar carteras de acciones, ETFs, CEDEARs y ADRs con foco en el **mercado argentino**, métricas de riesgo institucional, **rendimiento real vs. inflación (IPC INDEC)** y **backtesting cuantitativo**.
 
