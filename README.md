@@ -2,7 +2,7 @@
 
 Aplicación web interactiva construida en **Python + Streamlit + Plotly + yfinance + DolarAPI + ArgentinaDatos** para analizar carteras de acciones, ETFs, CEDEARs y ADRs con foco en el **mercado argentino**, métricas de riesgo institucional, **rendimiento real vs. inflación (IPC INDEC)** y **backtesting cuantitativo**.
 
-Desarrollado por **[Cristian Enzo Palacios](https://www.linkedin.com/in/cristian-enzo-palacios-40086278/)** · *Lic. en Administración · Data Analyst & Data Scientist*.
+Desarrollado por **[Cristian Enzo Palacios](https://www.linkedin.com/in/cristian-enzo-palacios-40086278/)** · *Estudiante avanzado de Lic. en Administración · Data Analyst & Data Scientist*.
 
 ---
 

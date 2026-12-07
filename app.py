@@ -963,7 +963,7 @@ with tab4:
 with tab5:
     st.subheader("🎓 Academia: IA + Python para Finanzas & Control Financiero")
     st.write(
-        "Creado por **Cristian Enzo Palacios** (Lic. en Administración · Data Analyst & Data Scientist). "
+        "Creado por **Cristian Enzo Palacios** (Estudiante avanzado de Lic. en Administración · Data Analyst & Data Scientist). "
         "Aprende a construir tus propias herramientas de análisis financiero con Python, Power BI e Inteligencia Artificial, "
         "o encarga un tablero a medida para tus finanzas personales o tu PyME."
     )
