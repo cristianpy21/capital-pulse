@@ -1,0 +1,8 @@
+ticker,nombre,categoria,cantidad,precio_compra
+AAPL,Apple Inc.,Tecnología,12,185.00
+MSFT,Microsoft Corp.,Tecnología,6,390.00
+NVDA,NVIDIA Corp.,Semiconductores,15,95.00
+MELI,MercadoLibre Inc.,LatAm / E-Commerce,2,1650.00
+SPY,SPDR S&P 500 ETF,ETF Índice,8,510.00
+KO,The Coca-Cola Co.,Consumo Defensivo,30,61.50
+YPF,YPF S.A. (ADR),Energía Argentina,45,21.00
